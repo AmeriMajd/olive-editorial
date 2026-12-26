@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open Shelf — a neighborhood book exchange</title>
+  <!-- EDITORIAL_STYLE -->
+  <style>
+    @page{size:794px 1123px;margin:0}
+    .brief{--oe-margin:42px}
+    .brief-header{padding-top:4px;border-top:5px solid var(--oe-olive);margin-bottom:26px}
+    .masthead{display:flex;justify-content:space-between;gap:24px;padding-top:16px;margin-bottom:16px}
+    .masthead p{margin:0}
+    .brief-header h1{font-size:55px;line-height:52px}
+    .brief-subtitle{font-family:var(--oe-font-display);font-size:28px;line-height:32px;color:var(--oe-ink);margin-top:5px}
+    .opening{display:grid;grid-template-columns:minmax(0,1fr) 254px;gap:28px;align-items:start}
+    .purpose{padding-top:2px}
+    .purpose h2{font-size:28px;line-height:30px;margin-bottom:12px;max-width:410px}
+    .purpose p{font-size:17px;line-height:23px;max-width:438px}
+    .facts{padding:18px 20px;background:var(--oe-olive-deep);color:var(--oe-paper)}
+    .facts h2{font-size:22px;line-height:23px;margin-bottom:13px}
+    .facts dl{display:grid;gap:12px}
+    .facts dl>div{display:grid;grid-template-columns:55px minmax(0,1fr);gap:11px;align-items:baseline}
+    .facts dt{font-size:14px;line-height:18px;font-weight:500;color:var(--oe-paper)}
+    .facts dd{font-size:16px;line-height:21px;font-weight:400;color:var(--oe-paper);margin-top:0}
+    .brief-section{margin-top:24px}
+    .brief-section>h2{font-size:22px;line-height:23px;margin-bottom:13px}
+    .deliverables{gap:24px;padding-top:15px;border-top:1px solid var(--oe-rule)}
+    .deliverables h3{font-size:22px;line-height:23px;margin-bottom:7px}
+    .deliverables p{font-size:17px;line-height:22px}
+    .deliverables .owner{font-size:14px;line-height:18px;font-weight:500;color:var(--oe-olive-deep);margin-top:11px}
+    .scope{padding-top:17px;border-top:1px solid var(--oe-rule);gap:30px}
+    .scope h3{font-size:20px;line-height:24px;margin-bottom:6px}
+    .scope p{font-size:16px;line-height:22px}
+    .schedule{--oe-steps:3;gap:24px;padding:15px 0 16px}
+    .schedule .week{font-size:14px;line-height:18px;font-weight:500;color:var(--oe-olive-deep);margin-bottom:6px}
+    .schedule h3{margin-bottom:7px}
+    .schedule .stage-copy{margin-top:0}
+    .decision{display:grid;grid-template-columns:142px minmax(0,1fr);gap:24px;align-items:start;margin-top:23px}
+    .decision .oe-label{color:var(--oe-olive-deep);padding-top:3px}
+    .decision p{margin:0}
+    .decision .oe-example{font-size:17px;line-height:24.5px}
+    .oe-footer{bottom:24px;font-size:13px;line-height:18px}
+  </style>
+</head>
+<body>
+  <main class="oe-page oe-page--a4 brief" data-page aria-label="Open Shelf project brief">
+    <header class="brief-header" data-qa-boundary>
+      <div class="masthead">
+        <p class="oe-label">Project brief</p>
+        <p class="oe-label">Community reading</p>
+      </div>
+      <h1>Open Shelf</h1>
+      <p class="brief-subtitle">A neighborhood book exchange</p>
+    </header>
+
+    <section class="opening" aria-label="Purpose and project facts" data-qa-boundary>
+      <div class="purpose">
+        <h2>Keep good books moving.</h2>
+        <p>Create a welcoming place where neighbors can leave a book, take a book, and discover a new voice. This pilot tests clear guidance and simple upkeep before the idea grows.</p>
+      </div>
+      <aside class="facts" data-qa-boundary>
+        <h2>Project facts</h2>
+        <dl>
+          <div><dt>Setting</dt><dd>One indoor site</dd></div>
+          <div><dt>Access</dt><dd>Free; no membership</dd></div>
+          <div><dt>Timing</dt><dd>Six weeks</dd></div>
+        </dl>
+      </aside>
+    </section>
+
+    <section class="brief-section" aria-labelledby="deliverables-title" data-qa-boundary>
+      <h2 id="deliverables-title">What the pilot will deliver</h2>
+      <div class="oe-columns-3 deliverables">
+        <article>
+          <h3>A ready shelf</h3>
+          <p>A reused shelf, category tabs, and donated books checked for condition.</p>
+          <p class="owner">Owner: project lead</p>
+        </article>
+        <article>
+          <h3>A clear invitation</h3>
+          <p>A welcome sign, exchange guidance, and a notice for the host’s local channels.</p>
+          <p class="owner">Owner: design lead</p>
+        </article>
+        <article>
+          <h3>A care guide</h3>
+          <p>A simple upkeep routine, volunteer rota, and a place to record feedback.</p>
+          <p class="owner">Owner: volunteer lead</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="brief-section" aria-labelledby="scope-title" data-qa-boundary>
+      <h2 id="scope-title">Scope boundaries</h2>
+      <div class="oe-columns-2 scope">
+        <div>
+          <h3>Included</h3>
+          <p>One indoor site, donated books, clear signage, and a volunteer-led trial.</p>
+        </div>
+        <div>
+          <h3>Outside this brief</h3>
+          <p>A lending catalogue, book purchases, outdoor installation, and additional sites.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="brief-section" aria-labelledby="schedule-title" data-qa-boundary>
+      <h2 id="schedule-title">Three stages to opening</h2>
+      <ol class="oe-flow schedule">
+        <li>
+          <p class="week">Weeks 1–2</p>
+          <h3>Agree the basics</h3>
+          <p class="stage-copy">The host confirms the site; the project lead tests the guidance with neighbors.</p>
+        </li>
+        <li>
+          <p class="week">Weeks 3–4</p>
+          <h3>Prepare the shelf</h3>
+          <p class="stage-copy">The team finishes the shelf and signs; the volunteer lead agrees the care rota.</p>
+        </li>
+        <li>
+          <p class="week">Weeks 5–6</p>
+          <h3>Open and learn</h3>
+          <p class="stage-copy">Volunteers open the exchange; the project lead reviews feedback with the host.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="decision" aria-label="Decision needed" data-qa-boundary>
+      <p class="oe-label">Decision needed</p>
+      <p class="oe-example"><span class="oe-mark oe-mark--peach">Host to choose one pilot location by the end of Week 2: the community-room lobby or the café entrance.</span></p>
+    </section>
+
+    <footer class="oe-footer" data-footer>
+      <span>Fictional project brief · Design-validation sample</span>
+      <span>01</span>
+    </footer>
+  </main>
+</body>
+</html>

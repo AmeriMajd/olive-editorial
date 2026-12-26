@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A field guide, three formats — fictional comparison</title>
+  <!-- EDITORIAL_STYLE -->
+  <style>
+    @page{size:1120px 800px;margin:0}
+    .oe-page{--oe-page-width:1120px;--oe-page-height:800px;--oe-margin:42px;padding-top:62px}
+    .sample-band{position:absolute;top:0;left:0;right:0;padding:10px 42px 9px;display:flex;justify-content:space-between;align-items:center}
+    .sample-band p{font-size:13px;line-height:18px;font-weight:500;margin:0}
+    .opening{margin-bottom:18px}
+    .opening h1{font-size:53px;line-height:56px}
+    .opening p{max-width:960px;margin-top:12px;font-size:17px;line-height:23px}
+    .section-heading{display:flex;justify-content:space-between;align-items:baseline;gap:24px;margin-bottom:16px}
+    .section-heading h2{font-size:24px;line-height:27px}
+    .section-heading .oe-label{color:var(--oe-olive-deep)}
+    .format-table th{padding:0 16px 11px 0;font-size:14px;line-height:19px}
+    .format-table thead th:not(:first-child){color:var(--oe-ink)}
+    .format-table tbody th{vertical-align:top;padding:7px 16px 7px 0;font-size:15px;line-height:20px;font-weight:400;color:var(--oe-ink);border-bottom:1px solid var(--oe-rule)}
+    .format-table td{padding:7px 16px 7px 0;font-size:15px;line-height:20px}
+    .format-table td:last-child,.format-table th:last-child{padding-right:0}
+    .format-table .group-start>*{border-top:1px solid var(--oe-table-rule)}
+    .format-table .oe-numeric{white-space:nowrap;color:var(--oe-ink)}
+    .row-note{color:var(--oe-muted);font-size:13px;line-height:18px}
+    .oe-footer{font-size:13px;line-height:18px;bottom:22px}
+    .oe-footer .folio{white-space:nowrap;color:var(--oe-olive-deep)}
+    .second .opening{margin-bottom:18px}
+    .second .opening h1{font-size:45px;line-height:48px}
+    .report-grid{display:grid;grid-template-columns:680px minmax(0,1fr);gap:36px;align-items:start}
+    .cost-heading{margin-bottom:13px}
+    .cost-heading h2{font-size:24px;line-height:27px;margin-bottom:6px}
+    .cost-table th{font-size:14px;line-height:18px;padding:0 14px 9px 0}
+    .cost-table tbody th{padding:8px 14px 8px 0;vertical-align:top;font-size:15px;line-height:20px;font-weight:400;color:var(--oe-ink);border-bottom:1px solid var(--oe-rule)}
+    .cost-table td{padding:8px 14px 8px 0;font-size:15px;line-height:20px;color:var(--oe-ink);vertical-align:middle;white-space:nowrap}
+    .cost-table td:last-child,.cost-table th:last-child{padding-right:0}
+    .cost-table .sum>*{border-top:1px solid var(--oe-table-rule)}
+    .cost-table .net>*{border-bottom:1px solid var(--oe-table-rule)}
+    .calculation-note{margin-top:11px;font-size:13px;line-height:18px;color:var(--oe-muted)}
+    .assumptions{margin-top:20px;border-top:1px solid var(--oe-rule);padding-top:14px}
+    .assumptions h3{font-size:21px;line-height:24px;margin-bottom:7px}
+    .assumptions p{font-size:14px;line-height:20px}
+    .assumptions p+p{margin-top:8px}
+    .editorial h2{font-size:24px;line-height:27px;margin-bottom:17px}
+    .editorial article+article{margin-top:18px}
+    .editorial h3{font-size:21px;line-height:24px;margin-bottom:5px}
+    .editorial p{font-size:15px;line-height:21px}
+    .recommendation{margin-top:20px;border-top:1px solid var(--oe-rule);padding-top:15px}
+    .recommendation .oe-label{color:var(--oe-olive-deep);margin-bottom:8px}
+    .recommendation .oe-example{font-size:16px;line-height:24px;color:var(--oe-ink)}
+    .recommendation p+p{margin-top:11px}
+  </style>
+</head>
+<body>
+  <main class="oe-page oe-page--landscape" data-page>
+    <div class="oe-hero sample-band">
+      <p>Fictional design-validation sample</p>
+      <p>Illustrative planning assumptions · USD</p>
+    </div>
+    <header class="opening">
+      <h1>A field guide, three formats</h1>
+      <p>One fictional guide to everyday observation, adapted by a small publisher for travel, repeat reference, or a guided session.</p>
+    </header>
+    <section data-qa-boundary>
+      <div class="section-heading">
+        <h2>Compare the reading object</h2>
+        <p class="oe-label">Assumed inputs, with saleable stock calculated.</p>
+      </div>
+      <table class="oe-table format-table" aria-label="Illustrative comparison of three field guide formats">
+        <colgroup><col style="width:29%"><col style="width:23.67%"><col style="width:23.66%"><col style="width:23.67%"></colgroup>
+        <thead><tr><th scope="col">Criterion and unit</th><th scope="col">Pocket edition</th><th scope="col">Desk edition</th><th scope="col">Workshop workbook</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Primary reading situation<br><span class="row-note">Editorial intent, not user research</span></th><td>Quick checks while<br>walking or travelling</td><td>Longer reading and<br>repeat reference at a table</td><td>Facilitated exercises<br>with space to write</td></tr>
+          <tr><th scope="row">Trim size, width × height (mm)</th><td class="oe-numeric">105 × 148</td><td class="oe-numeric">148 × 210</td><td class="oe-numeric">210 × 297</td></tr>
+          <tr><th scope="row">Interior extent (pages)</th><td class="oe-numeric">64</td><td class="oe-numeric">112</td><td class="oe-numeric">96</td></tr>
+          <tr><th scope="row">Write-in activity pages<br><span class="row-note">Included in the interior extent</span></th><td class="oe-numeric">8</td><td class="oe-numeric">16</td><td class="oe-numeric">48</td></tr>
+          <tr><th scope="row">Binding and intended<br>opening behavior</th><td>Saddle stitch;<br>compact spreads</td><td>Section sewn;<br>comfortable desk use</td><td>Wire binding;<br>folds back for writing</td></tr>
+          <tr><th scope="row">Interior paper weight (g per sq. m)</th><td class="oe-numeric">90</td><td class="oe-numeric">100</td><td class="oe-numeric">120</td></tr>
+          <tr class="group-start"><th scope="row">Assumed print run (copies)</th><td class="oe-numeric">600</td><td class="oe-numeric">400</td><td class="oe-numeric">300</td></tr>
+          <tr><th scope="row">Saleable stock (copies)<br><span class="row-note">Calculated as 90% of the run</span></th><td class="oe-numeric">540</td><td class="oe-numeric">360</td><td class="oe-numeric">270</td></tr>
+          <tr><th scope="row">Print &amp; bind / printed copy (USD)</th><td class="oe-numeric">$3.40</td><td class="oe-numeric">$5.80</td><td class="oe-numeric">$7.20</td></tr>
+          <tr><th scope="row">Packaging / saleable copy (USD)</th><td class="oe-numeric">$0.45</td><td class="oe-numeric">$0.70</td><td class="oe-numeric">$0.95</td></tr>
+          <tr><th scope="row">Illustrative list price / copy (USD)</th><td class="oe-numeric">$12.50</td><td class="oe-numeric">$22.00</td><td class="oe-numeric">$28.00</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <footer class="oe-footer" data-footer>
+      <span>Invented specifications and prices for design validation; no real product or supplier.</span>
+      <span class="folio">Format comparison · 1 / 2</span>
+    </footer>
+  </main>
+
+  <main class="oe-page oe-page--landscape second" data-page>
+    <div class="oe-hero sample-band">
+      <p>Fictional design-validation sample</p>
+      <p>Illustrative planning assumptions · USD</p>
+    </div>
+    <header class="opening">
+      <h1>Read the costs with the format.</h1>
+      <p>A fully sold scenario compares outlay and receipts. It is neither a demand estimate nor a profit forecast.</p>
+    </header>
+    <div class="report-grid">
+      <section data-qa-boundary>
+        <div class="cost-heading">
+          <h2>A bounded cost model</h2>
+          <p class="oe-caption">All amounts in USD. Fixed inputs are labelled; other rows are calculated.</p>
+        </div>
+        <table class="oe-table cost-table" aria-label="Illustrative cost calculation in US dollars">
+          <colgroup><col style="width:40%"><col style="width:20%"><col style="width:20%"><col style="width:20%"></colgroup>
+          <thead><tr><th scope="col">Cost or scenario result</th><th scope="col" class="oe-numeric">Pocket</th><th scope="col" class="oe-numeric">Desk</th><th scope="col" class="oe-numeric">Workbook</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Adaptation &amp; layout (fixed input)</th><td class="oe-numeric">$420.00</td><td class="oe-numeric">$640.00</td><td class="oe-numeric">$760.00</td></tr>
+            <tr><th scope="row">Print &amp; bind (run × print rate)</th><td class="oe-numeric">$2,040.00</td><td class="oe-numeric">$2,320.00</td><td class="oe-numeric">$2,160.00</td></tr>
+            <tr><th scope="row">Packaging (saleable × pack rate)</th><td class="oe-numeric">$243.00</td><td class="oe-numeric">$252.00</td><td class="oe-numeric">$256.50</td></tr>
+            <tr><th scope="row">Inbound freight (fixed input)</th><td class="oe-numeric">$120.00</td><td class="oe-numeric">$160.00</td><td class="oe-numeric">$180.00</td></tr>
+            <tr class="sum"><th scope="row">Total modeled outlay</th><td class="oe-numeric">$2,823.00</td><td class="oe-numeric">$3,372.00</td><td class="oe-numeric">$3,356.50</td></tr>
+            <tr><th scope="row">Full-list receipts (saleable × price)</th><td class="oe-numeric">$6,750.00</td><td class="oe-numeric">$7,920.00</td><td class="oe-numeric">$7,560.00</td></tr>
+            <tr class="net"><th scope="row">Surplus before excluded costs</th><td class="oe-numeric">$3,927.00</td><td class="oe-numeric">$4,548.00</td><td class="oe-numeric">$4,203.50</td></tr>
+          </tbody>
+        </table>
+        <p class="calculation-note">Outlay is the sum of the first four rows; surplus is receipts less outlay. Pocket example: $420.00 + (600 × $3.40) + (540 × $0.45) + $120.00 = $2,823.00.</p>
+        <div class="assumptions">
+          <h3>What the model assumes</h3>
+          <p>Each run reserves 10% for contributors, reference and replacements; 90% is saleable. No spoilage is assumed. All saleable stock is packed and sold directly at list price, without discounts or refunds.</p>
+          <p>Excluded: the shared core manuscript, tax, payment fees, outbound shipping, fulfilment labour, storage, marketing, returns, later revisions and contingency. The stated surplus is not a profit forecast.</p>
+        </div>
+      </section>
+      <aside class="editorial" data-qa-boundary>
+        <h2>Editorial consequences</h2>
+        <article>
+          <h3>Pocket: sharpen the entry</h3>
+          <p>The smallest page asks for concise explanations and a quick index, with little room for extended writing.</p>
+        </article>
+        <article>
+          <h3>Desk: deepen the reference</h3>
+          <p>A larger reading surface can support longer examples and cross-references. Its value depends on readers returning to it.</p>
+        </article>
+        <article>
+          <h3>Workbook: make space useful</h3>
+          <p>Half of its 96 pages are assigned to activities. Prompts, sequencing and facilitator testing must justify that allocation.</p>
+        </article>
+        <div class="recommendation">
+          <p class="oe-label">Qualified illustrative recommendation</p>
+          <p class="oe-example"><span class="oe-mark">For a portability-first brief, prototype the Pocket edition first.</span></p>
+          <p>It has the lowest modeled outlay under these invented rates. A real decision would also require handling tests, reader feedback and supplier quotes.</p>
+        </div>
+      </aside>
+    </div>
+    <footer class="oe-footer" data-footer>
+      <span>Illustrative comparison only; assumed inputs are not quotes or demand estimates.</span>
+      <span class="folio">Costs &amp; editorial trade-offs · 2 / 2</span>
+    </footer>
+  </main>
+</body>
+</html>

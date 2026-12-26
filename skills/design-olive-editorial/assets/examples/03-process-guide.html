@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>From submission to publication — Lantern Vale Press</title>
+  <!-- EDITORIAL_STYLE -->
+  <style>
+    @page{size:800px 1000px;margin:0}
+    .process-page{padding:0}
+    .process-hero{padding:28px 42px}
+    .process-hero h1{max-width:680px}
+    .process-hero .oe-eyebrow{margin-bottom:12px}
+    .process-hero .standfirst{font-size:17px;line-height:23px;margin-top:18px}
+    .route{position:absolute;left:42px;right:42px;top:259px}
+    .route h2{font-size:28px;line-height:32px}
+    .route-caption{font-size:15px;line-height:21px;margin-top:8px;max-width:700px}
+    .workflow{position:relative;width:716px;height:594px;margin-top:18px}
+    .workflow svg{position:absolute;inset:0;width:716px;height:594px;overflow:visible}
+    .route-line{fill:none;stroke:var(--oe-body);stroke-width:1.25;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#arrow)}
+    .loop-line{stroke:var(--oe-olive-deep);marker-end:url(#loop-arrow)}
+    .decision-shape{fill:var(--oe-paper);stroke:var(--oe-body);stroke-width:1.25}
+    .flow-node{position:absolute;display:flex;flex-direction:column;justify-content:center;border:1.25px solid var(--oe-body);background:var(--oe-paper);text-align:center;padding:7px 9px}
+    .flow-node .action{font-size:17px;line-height:21px;font-weight:400;color:var(--oe-ink)}
+    .flow-node .owner{font-size:14px;line-height:18px;font-weight:400;color:var(--oe-body);margin-top:2px}
+    .flow-node .state{font-size:14px;line-height:18px;font-weight:400;color:var(--oe-muted);margin-top:0}
+    .flow-node.main{left:233px;width:246px;height:60px}
+    .node-entry{top:0}
+    .node-read{top:89px}
+    .node-decline{left:0;top:202px;width:166px;height:72px}
+    .node-revise{left:550px;top:202px;width:166px;height:72px}
+    .node-revise .action{font-size:16px}
+    .node-edit{top:340px}
+    .node-proof{top:430px}
+    .node-release{top:520px;border-color:var(--oe-olive-deep)}
+    .decision-label{position:absolute;left:244px;top:214px;width:224px;text-align:center}
+    .decision-label .action{font-size:17px;line-height:21px;color:var(--oe-ink)}
+    .decision-label .owner{font-size:14px;line-height:18px;margin-top:2px;color:var(--oe-body)}
+    .branch-label{position:absolute;font-size:14px;line-height:18px;font-weight:500;color:var(--oe-ink);background:var(--oe-paper);padding:0 3px}
+    .branch-decline{left:170px;top:211px}
+    .branch-revise{left:489px;top:211px}
+    .branch-accept{left:367px;top:306px}
+    .return-label{left:513px;top:93px;color:var(--oe-olive-deep);font-weight:400}
+    .side-note{position:absolute;width:181px;top:338px}
+    .side-note h3{font-size:22px;line-height:24px;margin-bottom:9px}
+    .side-note p{font-size:16px;line-height:22px}
+    .note-decline{left:0}
+    .note-revision{right:0}
+    .side-note .oe-example{font-size:16px;line-height:24px;margin-top:15px}
+    .route .route-end{position:absolute;left:249px;top:660px;font-size:14px;line-height:18px}
+    .process-page .oe-footer{bottom:24px}
+    .running-head{display:flex;align-items:baseline;justify-content:space-between;gap:24px;border-bottom:1px solid var(--oe-rule);padding-bottom:15px}
+    .running-head .imprint{font-family:var(--oe-font-heading);font-size:24px;line-height:28px;font-weight:600}
+    .running-head .oe-label{color:var(--oe-olive-deep)}
+    .handoff-page{padding:34px 42px 42px}
+    .handoff-intro{margin-top:24px}
+    .handoff-intro .oe-eyebrow{margin-bottom:12px}
+    .handoff-intro h1{font-size:44px;line-height:46px}
+    .handoff-intro .intro-copy{margin-top:14px;max-width:660px;font-size:17px;line-height:23px}
+    .handoff-section{margin-top:28px}
+    .handoff-section h2{font-size:28px;line-height:32px;margin-bottom:17px}
+    .handoff-table col:nth-child(1){width:144px}
+    .handoff-table col:nth-child(2){width:233px}
+    .handoff-table col:nth-child(3){width:339px}
+    .handoff-table td{font-size:16px;line-height:21px;padding:12px 17px 12px 0}
+    .handoff-table th{padding-right:17px}
+    .handoff-table .route-name{color:var(--oe-ink)}
+    .handoff-table .handoff-sub{display:block;font-size:14px;line-height:18px;color:var(--oe-muted);margin-top:5px}
+    .release-section{margin-top:27px}
+    .release-section h2{font-size:28px;line-height:32px;margin-bottom:16px}
+    .release-checks{display:grid;grid-template-columns:1fr 1fr;column-gap:32px;row-gap:13px}
+    .release-checks li{margin:0;font-size:16px;line-height:22px}
+    .release-note{margin-top:17px;font-size:15px;line-height:22px;max-width:690px}
+  </style>
+</head>
+<body>
+  <main class="oe-page process-page" data-page aria-label="Page 1: Editorial route">
+    <header class="oe-hero process-hero" data-qa-boundary>
+      <p class="oe-eyebrow">Lantern Vale Press / Editorial practice</p>
+      <h1>From submission<br>to publication</h1>
+      <p class="standfirst">A practical route for an independent literary press.</p>
+    </header>
+    <section class="route" aria-labelledby="route-title">
+      <h2 id="route-title">Read, decide, return when needed</h2>
+      <p class="route-caption">Begin with a complete submission. Arrows name the decision and show the next owner.</p>
+      <figure class="workflow" aria-label="A complete submission moves to editorial assessment. The commissioning editor accepts, declines, or requests revision. Revision returns to assessment; acceptance moves through production and proof approval to publication." data-qa-boundary>
+        <svg viewBox="0 0 716 594" aria-hidden="true" focusable="false">
+          <defs>
+            <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L6 3.5 L0 7" fill="none" stroke="var(--oe-body)" stroke-width="1.25"/></marker>
+            <marker id="loop-arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L6 3.5 L0 7" fill="none" stroke="var(--oe-olive-deep)" stroke-width="1.25"/></marker>
+          </defs>
+          <path class="route-line" d="M356 60 V89"/>
+          <path class="route-line" d="M356 149 V176"/>
+          <path class="decision-shape" d="M356 176 L483 238 L356 300 L229 238 Z"/>
+          <path class="route-line" d="M229 238 H166"/>
+          <path class="route-line" d="M483 238 H550"/>
+          <path class="route-line loop-line" d="M633 202 V119 H479"/>
+          <path class="route-line" d="M356 300 V340"/>
+          <path class="route-line" d="M356 400 V430"/>
+          <path class="route-line" d="M356 490 V520"/>
+        </svg>
+        <div class="flow-node main node-entry" data-qa-boundary><p class="action">Log complete file</p><p class="owner">Managing editor · entry</p></div>
+        <div class="flow-node main node-read" data-qa-boundary><p class="action">Read &amp; assess</p><p class="owner">Commissioning editor</p></div>
+        <div class="decision-label" data-qa-boundary><p class="action">Decision</p><p class="owner">Commissioning editor</p></div>
+        <span class="branch-label branch-decline">Decline</span>
+        <span class="branch-label branch-revise">Revise</span>
+        <span class="branch-label branch-accept">Accept</span>
+        <span class="branch-label return-label">Return for a reread</span>
+        <div class="flow-node node-decline" data-qa-boundary><p class="action">Notify &amp; close</p><p class="owner">Managing editor</p><p class="state">Exit: closed file</p></div>
+        <div class="flow-node node-revise" data-qa-boundary><p class="action">Revise &amp; respond</p><p class="owner">Author</p><p class="state">New file + note</p></div>
+        <div class="flow-node main node-edit" data-qa-boundary><p class="action">Edit &amp; make proofs</p><p class="owner">Production editor</p></div>
+        <div class="flow-node main node-proof" data-qa-boundary><p class="action">Approve final proof</p><p class="owner">Author + production editor</p></div>
+        <div class="flow-node main node-release" data-qa-boundary><p class="action">Publish &amp; archive</p><p class="owner">Managing editor · exit</p></div>
+        <aside class="side-note note-decline" data-qa-boundary>
+          <h3>Close the record</h3>
+          <p>For a decline, the managing editor sends the decision and archives the file.</p>
+          <p class="oe-example"><span class="oe-mark">Acceptance moves forward only when scope and terms are agreed.</span></p>
+        </aside>
+        <aside class="side-note note-revision" data-qa-boundary>
+          <h3>Keep the loop open</h3>
+          <p>The author returns a new manuscript and a response note for another editorial read.</p>
+          <p class="oe-example"><span class="oe-mark oe-mark--blue">A revision request is not acceptance.</span></p>
+        </aside>
+      </figure>
+    </section>
+    <footer class="oe-footer" data-footer>
+      <span>Fictional design-validation sample · Lantern Vale Press</span>
+      <span>01 / 02</span>
+    </footer>
+  </main>
+  <main class="oe-page handoff-page" data-page aria-label="Page 2: Handoff responsibilities and release checklist">
+    <header class="running-head" data-qa-boundary><p class="imprint">Lantern Vale Press</p><p class="oe-label">Editorial practice / Handoffs</p></header>
+    <section class="handoff-intro" data-qa-boundary>
+      <p class="oe-eyebrow">02 / Carry the record forward</p>
+      <h1>Hand over a complete record.</h1>
+      <p class="intro-copy">The receiving owner needs the current version, the decision behind it and a clear next action. Keep those three things together.</p>
+    </section>
+    <section class="handoff-section" aria-labelledby="handoff-title" data-qa-boundary>
+      <h2 id="handoff-title">Handoff responsibilities</h2>
+      <table class="oe-table handoff-table">
+        <colgroup><col><col><col></colgroup>
+        <thead><tr><th scope="col">Handoff</th><th scope="col">Responsible owners</th><th scope="col">Acceptance criteria</th></tr></thead>
+        <tbody>
+          <tr><td><span class="route-name">Into assessment</span><span class="handoff-sub">Complete submission</span></td><td>Managing editor →<br>Commissioning editor</td><td>One logged version; manuscript and author details are readable; missing permissions are listed.</td></tr>
+          <tr><td><span class="route-name">Back for a reread</span><span class="handoff-sub">Revision route</span></td><td>Author →<br>Commissioning editor</td><td>A new manuscript and response note address each request. The editor makes a fresh decision.</td></tr>
+          <tr><td><span class="route-name">Into production</span><span class="handoff-sub">Accepted work</span></td><td>Commissioning editor +<br>managing editor →<br>Production editor</td><td>Accepted version, signed agreement and style notes travel together. Scope and terms are settled.</td></tr>
+          <tr><td><span class="route-name">Into release</span><span class="handoff-sub">Approved proof</span></td><td>Author + production editor →<br>Managing editor</td><td>Both approve the same final proof. Every correction is closed or explicitly waived in the log.</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="release-section" aria-labelledby="release-title" data-qa-boundary>
+      <h2 id="release-title">Before the managing editor releases it</h2>
+      <ul class="oe-checklist release-checks">
+        <li><span class="oe-check-box" aria-hidden="true"></span><span>Title, credits and contents match the signed proof.</span></li>
+        <li><span class="oe-check-box" aria-hidden="true"></span><span>Permissions and approvals are filed.</span></li>
+        <li><span class="oe-check-box" aria-hidden="true"></span><span>Final exports open; pages and links are checked.</span></li>
+        <li><span class="oe-check-box" aria-hidden="true"></span><span>Release date, live location and archive version are logged.</span></li>
+      </ul>
+      <p class="release-note"><span class="oe-mark oe-mark--peach">If a check is open, hold release.</span> The managing editor assigns the correction to the production editor and keeps the current version on record.</p>
+    </section>
+    <footer class="oe-footer" data-footer>
+      <span>Fictional design-validation sample · Lantern Vale Press</span>
+      <span>02 / 02</span>
+    </footer>
+  </main>
+</body>
+</html>
