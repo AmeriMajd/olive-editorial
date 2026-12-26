@@ -1,0 +1,29 @@
+name: Validate Olive Editorial
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r skills/design-olive-editorial/requirements.txt
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/check_package.py
+      - run: python skills/design-olive-editorial/scripts/compile_styles.py --check
+      - name: Render original examples (visual approval remains manual)
+        run: |
+          set -e
+          for name in 01-project-brief 02-comparison-report 03-process-guide; do
+            python skills/design-olive-editorial/scripts/render.py "$PWD/skills/design-olive-editorial/assets/examples/$name.html" --out "$PWD/build/$name"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: render-evidence
+          path: build/

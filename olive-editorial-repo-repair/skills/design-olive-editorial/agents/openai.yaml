@@ -1,0 +1,6 @@
+interface:
+  display_name: Olive Editorial
+  short_description: Create refined olive-and-ivory editorial designs
+  default_prompt: Use $design-olive-editorial to compose, render, and visually review my editorial design.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
